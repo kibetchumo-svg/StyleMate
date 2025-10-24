@@ -1,0 +1,146 @@
+.home-page {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Hero section */
+.hero {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("https://images.unsplash.com/photo-1611765083444-8f8e093ce67c?auto=format&fit=crop&w=1350&q=80")
+      center/cover no-repeat;
+  height: 90vh;
+}
+
+.hero h1 {
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.hero p {
+  color: #f1f1f1;
+}
+
+/* Feature images */
+.feature-img {
+  width: 80px;
+  height: 80px;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+/* Footer */
+.footer {
+  margin-top: 40px;
+  font-size: 14px;
+}
+/* Login Page Styling */
+.login-page {
+  display: flex;
+  height: 100vh;
+  background: #f9fafc;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Left Section */
+.login-left {
+  flex: 1;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  text-align: center;
+}
+
+.login-left h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.login-left p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 400px;
+}
+
+/* Right Section */
+.login-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-form {
+  width: 350px;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-form h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #333;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.login-form input:focus {
+  border-color: #2575fc;
+}
+
+.login-btn {
+  width: 100%;
+  background: #2575fc;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  background: #1e63d0;
+}
+
+/* Signup link */
+.signup-text {
+  margin-top: 20px;
+  color: #555;
+}
+
+.signup-link {
+  color: #2575fc;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}

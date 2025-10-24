@@ -1,0 +1,7 @@
+body { background: #f7f8fb; }
+.navbar .navbar-brand { font-weight: 700; }
+.footer { background: #222; color: #fff; padding: .6rem; margin-top: 20px; }
+.map-container { width: 100%; height: 100%; }
+
+.hero { border-bottom: 1px solid #eaeaea; }
+
